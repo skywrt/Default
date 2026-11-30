@@ -2,6 +2,8 @@
 #profile-update-interval: 1
 #support-url: https://github.com/skywrt/Default
 #profile-web-page-url: https://github.com/skywrt/Default
+vless://8197b9b9-8945-460f-99c9-325ef8a8a7c3@193.243.189.64:443?type=tcp&flow=xtls-rprx-vision&sni=no1.gofizz.in&pbk=631qtx5_iiR8HBYdp3duf2SMqdN0URE1AWVb85I_FFg&fp=chrome&headerType=none&security=reality&encryption=none&sid=b12c3119d219dc&spx=/b4fcc6d25bda84e#Skywrt
+vless://8197b9b9-8945-460f-99c9-325ef8a8a7c3@45.91.93.47:443?security=reality&fp=chrome&type=tcp&spx=/b4fcc6d25bda84e&sni=uk2.gofizz.in&headerType=none&encryption=none&pbk=WgTZR-o6VbFYeqb7iZNBh-izcWAQlpotOyxibJnAXVc&flow=xtls-rprx-vision&sid=f51489cb3d7e8be2#Skywrt
 vless://81caa837-c213-4731-a02e-662380ad1e2f@104.21.16.1:443?security=tls&encryption=none&type=ws&host=cxrolvpn.freev2-edb.workers.dev&path=/3BzRkDnEVV1LI56p?ed=2560&sni=cxrolvpn.freev2-edb.workers.dev&fp=chrome&alpn=http/1.1#Skywrt
 vless://81caa837-c213-4731-a02e-662380ad1e2f@104.21.80.1:80?security=none&encryption=none&type=ws&host=cxrolvpn.freev2-edb.workers.dev&path=/BJMz0Rpb9gejBzKP?ed=2560#Skywrt
 vless://81caa837-c213-4731-a02e-662380ad1e2f@www.speedtest.net:443?security=tls&encryption=none&type=ws&host=cxrolvpn.freev2-edb.workers.dev&path=/VeJJ5MwyXaAbhkV8?ed=2560&sni=cxrolvpn.freev2-edb.workers.dev&fp=chrome&alpn=http/1.1#Skywrt
@@ -1000,5 +1002,3 @@ vless://af3631e1-b5ca-430c-8d1c-bf6ea25041f4@185.18.250.2:443?encryption=none&fp
 vless://af3631e1-b5ca-430c-8d1c-bf6ea25041f4@185.18.250.2:443?encryption=none&fp=chrome&host=worker3.fotatoc62553.workers.dev&path=/ZSwEHuFy9lC7zgDp&security=tls&sni=worker3.fotatoc62553.workers.dev&type=ws#Skywrt
 vless://af3631e1-b5ca-430c-8d1c-bf6ea25041f4@185.18.250.2:443?encryption=none&fp=chrome&host=worker3.fotatoc62553.workers.dev&path=/ZSwEHuFy9lC7zgDp&security=tls&sni=worker3.fotatoc62553.workers.dev&type=ws#Skywrt
 vless://af3a7e12-989a-454c-fcae-d00fd50c5237@199.232.239.239:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/?ed=2056?/TELEGRAM--BYA--CHANEL---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud---@CoonfigCloud&security=tls&alpn=h2&encryption=none&insecure=0&host=mr_anonoijji.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=speedtest.net#Skywrt
-vless://af5eac96-e478-488a-bc8c-45269d7e8847@5.253.28.242:40443?security=reality&encryption=none&pbk=g77ZJbm18JEotapmVRjaXi133MzkbhkU2lxhVeXx8zw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=68a8#Skywrt
-vless://af5eac96-e478-488a-bc8c-45269d7e8847@dorado.yokkastars.com:40443?security=reality&encryption=none&pbk=g77ZJbm18JEotapmVRjaXi133MzkbhkU2lxhVeXx8zw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=68a8#Skywrt
