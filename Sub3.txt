@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://github.com/skywrt/Default
 #profile-web-page-url: https://github.com/skywrt/Default
+ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@23.157.88.61:2376#Skywrt
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#Skywrt
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#Skywrt
 ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#Skywrt
@@ -1001,4 +1002,3 @@ vless://23330bd9-62f9-0001-b0a2-41c7951bb51b@178.254.168.56:443?security=reality
 vless://23330bd9-62f9-0001-b0a2-41c7951bb51b@178.254.168.56:443?security=reality&encryption=none&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=brointelengence.com&sid=1c3e8241a8743df9#Skywrt
 vless://233a6319-d069-494f-a508-b6ddf3ad8a67@91.107.152.118:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=c3ktxgfp7fd5.dop74.com#Skywrt
 vless://233a6319-d069-494f-a508-b6ddf3ad8a67@91.107.152.118:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.AnKNH3hAXNounUGPxTOd5z4-S2KjAp1jo9S7ZEykfFY&host=play.google.com&headerType=http&type=tcp&flow=xtls-rprx-vision#Skywrt
-vless://23578a2c-2493-41f0-89ef-d7d3a7b85252@152.53.90.42:8443?encryption=none&security=tls&sni=usa1.pad-service.com&fp=chrome&allowinsecure=0&type=ws&host=usa1.pad-service.com&path=/USA1#Skywrt
